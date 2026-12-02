@@ -205,7 +205,7 @@ export default function App() {
       case "settings":
         return "Local to this device";
       case "website":
-        return "echox.praveenai.tech";
+        return "echox.praveenx.dev";
       case "support":
         return "saipraveenamujuri@gmail.com";
       case "about":

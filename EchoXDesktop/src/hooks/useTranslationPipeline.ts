@@ -330,7 +330,7 @@ export function useTranslationPipeline(): UseTranslationPipelineResult {
         return;
       }
 
-      const pollUrl = `https://api.praveenai.tech/progress/${jobId}`;
+      const pollUrl = `https://api.praveenx.dev/progress/${jobId}`;
       console.log(`[pipeline] job_id=${jobId} polling=${pollUrl}`);
 
       setState((prev) => ({

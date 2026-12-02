@@ -117,13 +117,13 @@ export default function Footer() {
           © {new Date().getFullYear()} EchoX. All rights reserved.
         </span>
         <a
-          href="https://praveenai.tech"
+          href="https://praveenx.dev"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[12px] hover:underline transition-opacity duration-200 hover:opacity-80"
           style={{ color: muted }}
         >
-          praveenai.tech
+          praveenx.dev
         </a>
       </div>
     </footer>

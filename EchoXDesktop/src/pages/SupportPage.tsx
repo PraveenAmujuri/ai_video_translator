@@ -1,9 +1,9 @@
 import { openUrl } from "@tauri-apps/plugin-opener";
 
 const SUPPORT_EMAIL = "saipraveenamujuri@gmail.com";
-const WEBSITE_URL = "https://echox.praveenai.tech";
-const BUG_REPORT_URL = "https://echox.praveenai.tech/support/bug";
-const FEATURE_REQUEST_URL = "https://echox.praveenai.tech/support/feature";
+const WEBSITE_URL = "https://echox.praveenx.dev";
+const BUG_REPORT_URL = "https://echox.praveenx.dev/support/bug";
+const FEATURE_REQUEST_URL = "https://echox.praveenx.dev/support/feature";
 
 function MailIcon({ size = 16 }: { size?: number }) {
   return (
@@ -137,7 +137,7 @@ export function SupportPage() {
               onClick={() => openUrl(WEBSITE_URL)}
             >
               <GlobeIcon size={13} />
-              echox.praveenai.tech
+              echox.praveenx.dev
             </button>
           </div>
         </div>

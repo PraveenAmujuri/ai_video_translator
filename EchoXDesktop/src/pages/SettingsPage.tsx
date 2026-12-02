@@ -13,7 +13,7 @@ interface SettingsPageProps {
   historyCount: number;
 }
 
-export const BACKEND_URL = "https://api.praveenai.tech";
+export const BACKEND_URL = "https://api.praveenx.dev";
 const MAX_UPLOAD_MB = 200;
 
 export function SettingsPage({

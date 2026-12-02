@@ -17,7 +17,7 @@ export default function VideoPlayer({ videoUrl, subtitleUrl }) {
       try {
         const fullUrl = subtitleUrl.startsWith("http")
           ? subtitleUrl
-          : `${import.meta.env.VITE_API_BASE_URL || "https://api.praveenai.tech"}${subtitleUrl}`;
+          : `${import.meta.env.VITE_API_BASE_URL || "https://api.praveenx.dev"}${subtitleUrl}`;
         const res = await fetch(fullUrl);
         const text = await res.text();
         const dataUrl = "data:text/vtt;charset=utf-8," + encodeURIComponent(text);
@@ -36,7 +36,7 @@ export default function VideoPlayer({ videoUrl, subtitleUrl }) {
     ? videoUrl
     : `${
         import.meta.env.VITE_API_BASE_URL ||
-        "https://api.praveenai.tech"
+        "https://api.praveenx.dev"
       }${videoUrl}`;
 
   const handleMetadata = () => {

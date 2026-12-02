@@ -47,7 +47,13 @@ class Settings(BaseSettings):
     HLS_SEGMENT_TIME: int = 6
     HLS_LIST_SIZE: int = 0
 
-    CORS_ORIGINS: list = ["http://localhost:3000", "http://localhost:5173", "http://localhost"]
+    CORS_ORIGINS: list = [
+        "https://echox.praveenx.dev",
+        "http://localhost:3000",
+        "http://localhost:5173",
+        "http://localhost:1420",
+        "http://localhost",
+    ]
 
     class Config:
         env_file = ".env"

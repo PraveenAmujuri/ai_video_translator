@@ -8,7 +8,7 @@ use tauri::{AppHandle, Emitter, Manager};
 use ort::session::Session;
 use ort::value::TensorRef;
 
-const ENGINE_ZIP_URL: &str = "https://api.praveenai.tech/static/separation-engine-win.zip";
+const ENGINE_ZIP_URL: &str = "https://api.praveenx.dev/static/separation-engine-win.zip";
 
 #[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct ModelInfo {
@@ -906,13 +906,13 @@ pub async fn download_dubbed_voice(
     let dest_path = temp_dir.join("dubbed_audio.wav");
 
     // Try downloading the lossless wav file first
-    let mut download_url = format!("https://api.praveenai.tech/outputs/{}/translated_audio.wav", job_id);
+    let mut download_url = format!("https://api.praveenx.dev/outputs/{}/translated_audio.wav", job_id);
     let client = reqwest::Client::new();
     let mut response = client.get(&download_url).send().await;
 
     // Fallback to dubbed_audio.mp3 if wav is not found
     if response.is_err() || !response.as_ref().unwrap().status().is_success() {
-        download_url = format!("https://api.praveenai.tech/outputs/{}/dubbed_audio.mp3", job_id);
+        download_url = format!("https://api.praveenx.dev/outputs/{}/dubbed_audio.mp3", job_id);
         response = client.get(&download_url).send().await;
     }
 
@@ -958,7 +958,7 @@ pub async fn download_job_subtitles(
 
     // 1. Download subtitles.srt for local FFmpeg merging
     let srt_dest = temp_dir.join("subtitles.srt");
-    let srt_url = format!("https://api.praveenai.tech/outputs/{}/subtitles.srt", job_id);
+    let srt_url = format!("https://api.praveenx.dev/outputs/{}/subtitles.srt", job_id);
     let srt_res = client.get(&srt_url).send().await
         .map_err(|e| format!("Failed to fetch SRT subtitles: {}", e))?;
 
@@ -978,7 +978,7 @@ pub async fn download_job_subtitles(
 
     // 2. Download subtitles.vtt for frontend player track loading
     let vtt_dest = temp_dir.join("subtitles.vtt");
-    let vtt_url = format!("https://api.praveenai.tech/outputs/{}/subtitles.vtt", job_id);
+    let vtt_url = format!("https://api.praveenx.dev/outputs/{}/subtitles.vtt", job_id);
     let vtt_res = client.get(&vtt_url).send().await
         .map_err(|e| format!("Failed to fetch VTT subtitles: {}", e))?;
 
@@ -1008,7 +1008,7 @@ pub async fn get_job_vtt_data(
     _app: AppHandle,
     job_id: String,
 ) -> Result<String, String> {
-    let download_url = format!("https://api.praveenai.tech/outputs/{}/subtitles.vtt", job_id);
+    let download_url = format!("https://api.praveenx.dev/outputs/{}/subtitles.vtt", job_id);
     let client = reqwest::Client::new();
     let response = client.get(&download_url).send().await
         .map_err(|e| format!("Failed to connect to backend: {}", e))?;

@@ -5,7 +5,7 @@ import type {
   StreamEndpointsResponse,
 } from "../types";
 
-const BASE_URL = "https://api.praveenai.tech";
+const BASE_URL = "https://api.praveenx.dev";
 const MAX_FILE_BYTES = 200 * 1024 * 1024;
 const POLL_INTERVAL_MS = 2000;
 

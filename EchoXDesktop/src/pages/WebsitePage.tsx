@@ -1,7 +1,7 @@
 import { openUrl } from "@tauri-apps/plugin-opener";
 
-const WEBSITE_URL = "https://echox.praveenai.tech";
-const DOCS_URL = "https://echox.praveenai.tech/docs";
+const WEBSITE_URL = "https://echox.praveenx.dev";
+const DOCS_URL = "https://echox.praveenx.dev/docs";
 const GITHUB_URL = "https://github.com/PraveenAmujuri/ai_video_translator";
 
 function ExternalLinkIcon({ size = 14 }: { size?: number }) {
@@ -124,7 +124,7 @@ export function WebsitePage() {
           onClick={(e) => { e.preventDefault(); openUrl(WEBSITE_URL); }}
         >
           <GlobeIcon size={12} />
-          echox.praveenai.tech
+          echox.praveenx.dev
         </a>
       </section>
 
@@ -137,13 +137,13 @@ export function WebsitePage() {
           <LinkRow
             icon={<GlobeIcon size={15} />}
             title="EchoX Website"
-            meta="echox.praveenai.tech"
+            meta="echox.praveenx.dev"
             url={WEBSITE_URL}
           />
           <LinkRow
             icon={<BookIcon size={15} />}
             title="Documentation"
-            meta="echox.praveenai.tech/docs"
+            meta="echox.praveenx.dev/docs"
             url={DOCS_URL}
           />
           <LinkRow

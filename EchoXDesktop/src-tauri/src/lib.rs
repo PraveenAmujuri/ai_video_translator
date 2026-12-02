@@ -13,7 +13,7 @@ use tokio_util::codec::{BytesCodec, FramedRead};
 mod separation;
 use separation::{check_and_install_demucs_engine, run_local_audio_separation, run_local_audio_mixing, download_dubbed_voice, download_job_subtitles, get_job_vtt_data, cleanup_local_job_files};
 
-const BACKEND_URL: &str = "https://api.praveenai.tech";
+const BACKEND_URL: &str = "https://api.praveenx.dev";
 const MAX_FILE_BYTES: u64 = 200 * 1024 * 1024;
 const YTDLP_GITHUB_API: &str =
     "https://api.github.com/repos/yt-dlp/yt-dlp/releases/latest";

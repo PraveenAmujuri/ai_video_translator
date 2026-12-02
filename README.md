@@ -295,7 +295,7 @@ CORS_ORIGINS=["http://localhost:3000","http://localhost:5173","http://localhost"
 ## Deployment & Production
 
 ### Frontend (Web App)
-* **Status**: Deployed and active at [https://echox.praveenai.tech/](https://echox.praveenai.tech/).
+* **Status**: Deployed and active at [https://echox.praveenx.dev/](https://echox.praveenx.dev/).
 * **Platform**: Hosted on **Vercel** with client-side subpath URL rewrites configured in `vercel.json`.
 
 ### Backend (FastAPI Application)
