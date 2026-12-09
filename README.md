@@ -304,3 +304,61 @@ CORS_ORIGINS=["http://localhost:3000","http://localhost:5173","http://localhost"
 
 ### Desktop Client Installers
 * **Releases**: Compiled desktop installers (Windows, macOS, Linux) are published under [GitHub Releases v1.0.0](https://github.com/PraveenAmujuri/ai_video_translator/releases/tag/v1.0.0).
+
+---
+
+## Docker Usage
+
+You can run the backend API, Nginx reverse proxy, and Certbot SSL service using Docker Compose from the repository root:
+
+1. Ensure a `.env` file exists at the repository root (or `backend/.env` as configured) with `GEMINI_API_KEY` set.
+2. Start the containers:
+   ```bash
+   docker-compose up --build
+   ```
+
+---
+
+## Testing & Linting
+
+- **Frontend (`frontend/`)**:
+  - Lint: `npm run lint` (`eslint .`)
+  - Build: `npm run build` (`vite build`)
+- **Desktop (`EchoXDesktop/`)**:
+  - Type-check & Build: `npm run build` (`tsc && vite build`)
+- **Backend (`backend/`)**:
+  - Direct pipeline script: `python test_pipeline_direct.py`
+
+---
+
+## Known Limitations
+
+- **File Size**: Web uploads are limited to 200MB.
+- **External API Dependency**: Transcription and translation require a valid `GEMINI_API_KEY` and internet access to the Google Gemini API.
+- **System Dependencies**: `FFmpeg` must be installed and available in your system `PATH`.
+- **CPU Processing**: Local ONNX Runtime source separation (music/vocal splitting) and Piper TTS synthesis run on CPU, which can be resource-intensive for long videos.
+- **Test Coverage**: Automated unit and integration test coverage is currently limited.
+
+---
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, branch naming, commit guidelines, and the pull request process. All contributors are expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+---
+
+## Security
+
+Please review [SECURITY.md](SECURITY.md) for instructions on reporting security vulnerabilities privately and best practices for protecting API keys and user data.
+
+---
+
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for planned short-term, medium-term, and long-term improvements.
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
